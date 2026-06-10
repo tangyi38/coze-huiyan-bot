@@ -1,0 +1,10 @@
+# 慧眼牧踪 Coze 适配版 - Railway 部署配置
+
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "npm start"
+healthcheckPath = "/"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"
